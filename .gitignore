@@ -1,0 +1,51 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials (never commit secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+.aws/
+.azure/
+.streamlit/secrets.toml
+
+# Local databases and Spark runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Logs, OS, and IDE files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

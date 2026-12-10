@@ -89,27 +89,22 @@ This metric helps organizations understand the average cloud infrastructure cost
 FinOpsFlow/
 │
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   ├── raw/                 # Raw AWS, Azure, and user activity datasets
+│   └── processed/           # Cleaned and standardized datasets
 │
-├── notebooks/
-│   └── exploratory_data_analysis.ipynb
+├── notebooks/               # Exploratory Data Analysis (EDA) notebooks
+├── src/                     # Core Python modules (ingestion, cleaning, analysis)
+│   └── __init__.py
+├── dashboard/               # Interactive Streamlit dashboard (upcoming)
+├── reports/                 # Generated analytical reports and exports
+├── docs/                    # Project documentation and notes
+├── tests/                   # Unit and integration tests
+│   └── __init__.py
 │
-├── src/
-│   ├── data_collection.py
-│   ├── data_cleaning.py
-│   ├── data_processing.py
-│   └── cost_analysis.py
-│
-├── dashboard/
-│   └── app.py
-│
-├── reports/
-├── docs/
-│
-├── main.py
-├── requirements.txt
-└── README.md
+├── .gitignore               # Git exclusion rules
+├── config.yaml              # Non-sensitive project configuration
+├── requirements.txt         # Python dependencies
+└── README.md                # Project overview and setup guide
 ```
 
 ## Installation and Setup
@@ -117,7 +112,7 @@ FinOpsFlow/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mani948/FinOpsFlow.git
+git clone https://github.com/mani948/FinOps.git FinOpsFlow
 ```
 
 ### 2. Navigate to the Project
@@ -141,13 +136,7 @@ venv\Scripts\activate
 ### 5. Install Dependencies
 
 ```bash
-pip install pandas numpy matplotlib seaborn plotly streamlit jupyter pyarrow openpyxl
-```
-
-### 6. Run the Project
-
-```bash
-python main.py
+pip install -r requirements.txt
 ```
 
 ## Expected Outcomes
@@ -183,7 +172,7 @@ Data Analytics | Infotact Solutions
 
 GitHub Profile: https://github.com/mani948
 
-GitHub Repository: https://github.com/mani948/FinOpsFlow
+GitHub Repository: https://github.com/mani948/FinOps
 
 ## Project Status
 

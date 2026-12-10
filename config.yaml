@@ -1,0 +1,22 @@
+# FinOpsFlow Configuration
+# Stores non-sensitive project paths, supported cloud providers, and KPI defaults.
+
+project:
+  name: "FinOpsFlow"
+  subtitle: "Cloud Cost Intelligence & Unit Economics Engine"
+  version: "0.1.0"
+  currency: "USD"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  reports: "reports"
+  docs: "docs"
+
+cloud_providers:
+  - "AWS"
+  - "Azure"
+
+metrics:
+  primary_kpi: "cost_per_premium_user"
+  aggregation_granularity: "monthly"
