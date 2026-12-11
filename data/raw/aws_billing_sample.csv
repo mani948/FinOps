@@ -1,0 +1,19 @@
+billing_date,cloud_provider,service_name,usage_quantity,usage_unit,cost,currency,region,environment,data_source
+2026-10-01,AWS,Amazon EC2,720,Hours,86.40,USD,us-east-1,production,synthetic_sample
+2026-10-05,AWS,Amazon S3,1500,GB-Month,34.50,USD,us-east-1,production,synthetic_sample
+2026-10-10,AWS,Amazon RDS,480,Hours,67.20,USD,ap-south-1,production,synthetic_sample
+2026-10-15,AWS,AWS Lambda,2500000,Requests,4.20,USD,us-east-1,production,synthetic_sample
+2026-10-20,AWS,Amazon CloudFront,850,GB,72.25,USD,global,production,synthetic_sample
+2026-10-25,AWS,Amazon EC2,360,Hours,28.80,USD,eu-west-1,staging,synthetic_sample
+2026-11-01,AWS,Amazon EC2,744,Hours,89.28,USD,us-east-1,production,synthetic_sample
+2026-11-06,AWS,Amazon S3,1680,GB-Month,38.64,USD,us-east-1,production,synthetic_sample
+2026-11-11,AWS,Amazon RDS,500,Hours,70.00,USD,ap-south-1,production,synthetic_sample
+2026-11-16,AWS,AWS Lambda,3100000,Requests,5.15,USD,us-east-1,production,synthetic_sample
+2026-11-21,AWS,Amazon CloudFront,920,GB,78.20,USD,global,production,synthetic_sample
+2026-11-26,AWS,Amazon EC2,300,Hours,24.00,USD,eu-west-1,development,synthetic_sample
+2026-12-01,AWS,Amazon EC2,744,Hours,91.50,USD,us-east-1,production,synthetic_sample
+2026-12-05,AWS,Amazon S3,1820,GB-Month,41.86,USD,us-east-1,production,synthetic_sample
+2026-12-08,AWS,Amazon RDS,520,Hours,72.80,USD,ap-south-1,production,synthetic_sample
+2026-12-10,AWS,AWS Lambda,3450000,Requests,5.80,USD,us-east-1,production,synthetic_sample
+2026-12-11,AWS,Amazon CloudFront,1010,GB,85.85,USD,global,production,synthetic_sample
+2026-12-11,AWS,Amazon EC2,320,Hours,25.60,USD,eu-west-1,staging,synthetic_sample

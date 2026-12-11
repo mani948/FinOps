@@ -1,0 +1,19 @@
+billing_date,cloud_provider,service_name,usage_quantity,usage_unit,cost,currency,region,environment,data_source
+2026-10-02,Azure,Virtual Machines,680,Hours,74.80,USD,eastus,production,synthetic_sample
+2026-10-07,Azure,Azure Blob Storage,1400,GB-Month,28.00,USD,eastus,production,synthetic_sample
+2026-10-12,Azure,Azure SQL Database,450,vCore-Hours,63.00,USD,centralindia,production,synthetic_sample
+2026-10-18,Azure,Azure Functions,1800000,Executions,3.10,USD,eastus,production,synthetic_sample
+2026-10-22,Azure,Azure App Service,720,Hours,54.00,USD,westeurope,production,synthetic_sample
+2026-10-27,Azure,Virtual Machines,280,Hours,22.40,USD,westeurope,staging,synthetic_sample
+2026-11-02,Azure,Virtual Machines,710,Hours,78.10,USD,eastus,production,synthetic_sample
+2026-11-07,Azure,Azure Blob Storage,1550,GB-Month,31.00,USD,eastus,production,synthetic_sample
+2026-11-12,Azure,Azure SQL Database,480,vCore-Hours,67.20,USD,centralindia,production,synthetic_sample
+2026-11-18,Azure,Azure Functions,2200000,Executions,3.85,USD,eastus,production,synthetic_sample
+2026-11-23,Azure,Azure App Service,720,Hours,54.00,USD,westeurope,production,synthetic_sample
+2026-11-28,Azure,Virtual Machines,240,Hours,19.20,USD,westeurope,development,synthetic_sample
+2026-12-02,Azure,Virtual Machines,730,Hours,80.30,USD,eastus,production,synthetic_sample
+2026-12-06,Azure,Azure Blob Storage,1700,GB-Month,34.00,USD,eastus,production,synthetic_sample
+2026-12-09,Azure,Azure SQL Database,510,vCore-Hours,71.40,USD,centralindia,production,synthetic_sample
+2026-12-10,Azure,Azure Functions,2600000,Executions,4.45,USD,eastus,production,synthetic_sample
+2026-12-11,Azure,Azure App Service,744,Hours,55.80,USD,westeurope,production,synthetic_sample
+2026-12-11,Azure,Virtual Machines,260,Hours,20.80,USD,westeurope,staging,synthetic_sample
