@@ -1,0 +1,37 @@
+billing_date,cloud_provider,service_name,usage_quantity,usage_unit,cost,currency,region,environment,data_source,source_file
+2026-10-01,AWS,Amazon EC2,720.0,Hours,86.4,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-10-02,Azure,Virtual Machines,680.0,Hours,74.8,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-10-05,AWS,Amazon S3,1500.0,GB-Month,34.5,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-10-07,Azure,Azure Blob Storage,1400.0,GB-Month,28.0,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-10-10,AWS,Amazon RDS,480.0,Hours,67.2,USD,ap-south-1,production,synthetic_sample,aws_billing_sample.csv
+2026-10-12,Azure,Azure SQL Database,450.0,vCore-Hours,63.0,USD,centralindia,production,synthetic_sample,azure_billing_sample.csv
+2026-10-15,AWS,AWS Lambda,2500000.0,Requests,4.2,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-10-18,Azure,Azure Functions,1800000.0,Executions,3.1,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-10-20,AWS,Amazon CloudFront,850.0,GB,72.25,USD,global,production,synthetic_sample,aws_billing_sample.csv
+2026-10-22,Azure,Azure App Service,720.0,Hours,54.0,USD,westeurope,production,synthetic_sample,azure_billing_sample.csv
+2026-10-25,AWS,Amazon EC2,360.0,Hours,28.8,USD,eu-west-1,staging,synthetic_sample,aws_billing_sample.csv
+2026-10-27,Azure,Virtual Machines,280.0,Hours,22.4,USD,westeurope,staging,synthetic_sample,azure_billing_sample.csv
+2026-11-01,AWS,Amazon EC2,744.0,Hours,89.28,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-11-02,Azure,Virtual Machines,710.0,Hours,78.1,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-11-06,AWS,Amazon S3,1680.0,GB-Month,38.64,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-11-07,Azure,Azure Blob Storage,1550.0,GB-Month,31.0,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-11-11,AWS,Amazon RDS,500.0,Hours,70.0,USD,ap-south-1,production,synthetic_sample,aws_billing_sample.csv
+2026-11-12,Azure,Azure SQL Database,480.0,vCore-Hours,67.2,USD,centralindia,production,synthetic_sample,azure_billing_sample.csv
+2026-11-16,AWS,AWS Lambda,3100000.0,Requests,5.15,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-11-18,Azure,Azure Functions,2200000.0,Executions,3.85,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-11-21,AWS,Amazon CloudFront,920.0,GB,78.2,USD,global,production,synthetic_sample,aws_billing_sample.csv
+2026-11-23,Azure,Azure App Service,720.0,Hours,54.0,USD,westeurope,production,synthetic_sample,azure_billing_sample.csv
+2026-11-26,AWS,Amazon EC2,300.0,Hours,24.0,USD,eu-west-1,development,synthetic_sample,aws_billing_sample.csv
+2026-11-28,Azure,Virtual Machines,240.0,Hours,19.2,USD,westeurope,development,synthetic_sample,azure_billing_sample.csv
+2026-12-01,AWS,Amazon EC2,744.0,Hours,91.5,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-12-02,Azure,Virtual Machines,730.0,Hours,80.3,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-12-05,AWS,Amazon S3,1820.0,GB-Month,41.86,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-12-06,Azure,Azure Blob Storage,1700.0,GB-Month,34.0,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-12-08,AWS,Amazon RDS,520.0,Hours,72.8,USD,ap-south-1,production,synthetic_sample,aws_billing_sample.csv
+2026-12-09,Azure,Azure SQL Database,510.0,vCore-Hours,71.4,USD,centralindia,production,synthetic_sample,azure_billing_sample.csv
+2026-12-10,AWS,AWS Lambda,3450000.0,Requests,5.8,USD,us-east-1,production,synthetic_sample,aws_billing_sample.csv
+2026-12-10,Azure,Azure Functions,2600000.0,Executions,4.45,USD,eastus,production,synthetic_sample,azure_billing_sample.csv
+2026-12-11,AWS,Amazon CloudFront,1010.0,GB,85.85,USD,global,production,synthetic_sample,aws_billing_sample.csv
+2026-12-11,AWS,Amazon EC2,320.0,Hours,25.6,USD,eu-west-1,staging,synthetic_sample,aws_billing_sample.csv
+2026-12-11,Azure,Azure App Service,744.0,Hours,55.8,USD,westeurope,production,synthetic_sample,azure_billing_sample.csv
+2026-12-11,Azure,Virtual Machines,260.0,Hours,20.8,USD,westeurope,staging,synthetic_sample,azure_billing_sample.csv
