@@ -1,0 +1,28 @@
+{
+  "dataset_name": "cleaned_billing.parquet",
+  "total_records_checked": 36,
+  "valid_records": 36,
+  "invalid_records": 0,
+  "suspicious_records_flagged": 0,
+  "missing_values_total": 0,
+  "missing_values_by_column": {
+    "billing_date": 0,
+    "cloud_provider": 0,
+    "service_name": 0,
+    "usage_quantity": 0,
+    "usage_unit": 0,
+    "cost": 0,
+    "currency": 0,
+    "region": 0,
+    "environment": 0,
+    "data_source": 0,
+    "source_file": 0
+  },
+  "duplicate_records": 0,
+  "currencies_found": [
+    "USD"
+  ],
+  "currency_consistent": true,
+  "missing_required_columns": [],
+  "validation_issues": []
+}
