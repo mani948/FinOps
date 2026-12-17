@@ -1,0 +1,365 @@
+{
+  "data_notice": "Synthetic sample data for development/testing only.",
+  "currency": "USD",
+  "total_expenditure": 1687.43,
+  "aws_expenditure": {
+    "cloud_provider": "AWS",
+    "record_count": 18,
+    "total_cost": 922.03,
+    "share_pct": 54.64,
+    "mean_cost": 51.22,
+    "median_cost": 54.53,
+    "min_cost": 4.2,
+    "max_cost": 91.5
+  },
+  "azure_expenditure": {
+    "cloud_provider": "Azure",
+    "record_count": 18,
+    "total_cost": 765.4,
+    "share_pct": 45.36,
+    "mean_cost": 42.52,
+    "median_cost": 44.0,
+    "min_cost": 3.1,
+    "max_cost": 80.3
+  },
+  "provider_comparison": {
+    "aws_minus_azure_cost": 156.63,
+    "aws_vs_azure_pct_diff": 20.46
+  },
+  "highest_cost_services": {
+    "top_overall": [
+      {
+        "rank": 1,
+        "cloud_provider": "AWS",
+        "service_name": "Amazon EC2",
+        "record_count": 6,
+        "total_cost": 345.58,
+        "mean_cost": 57.6,
+        "total_usage": 3188.0,
+        "cost_share_pct": 20.48,
+        "cumulative_share_pct": 20.48
+      },
+      {
+        "rank": 2,
+        "cloud_provider": "Azure",
+        "service_name": "Virtual Machines",
+        "record_count": 6,
+        "total_cost": 295.6,
+        "mean_cost": 49.27,
+        "total_usage": 2900.0,
+        "cost_share_pct": 17.52,
+        "cumulative_share_pct": 38.0
+      },
+      {
+        "rank": 3,
+        "cloud_provider": "AWS",
+        "service_name": "Amazon CloudFront",
+        "record_count": 3,
+        "total_cost": 236.3,
+        "mean_cost": 78.77,
+        "total_usage": 2780.0,
+        "cost_share_pct": 14.0,
+        "cumulative_share_pct": 52.0
+      },
+      {
+        "rank": 4,
+        "cloud_provider": "AWS",
+        "service_name": "Amazon RDS",
+        "record_count": 3,
+        "total_cost": 210.0,
+        "mean_cost": 70.0,
+        "total_usage": 1500.0,
+        "cost_share_pct": 12.44,
+        "cumulative_share_pct": 64.45
+      },
+      {
+        "rank": 5,
+        "cloud_provider": "Azure",
+        "service_name": "Azure SQL Database",
+        "record_count": 3,
+        "total_cost": 201.6,
+        "mean_cost": 67.2,
+        "total_usage": 1440.0,
+        "cost_share_pct": 11.95,
+        "cumulative_share_pct": 76.39
+      }
+    ],
+    "top_by_provider": {
+      "AWS": {
+        "rank": 1,
+        "cloud_provider": "AWS",
+        "service_name": "Amazon EC2",
+        "record_count": 6,
+        "total_cost": 345.58,
+        "mean_cost": 57.6,
+        "total_usage": 3188.0,
+        "cost_share_pct": 20.48,
+        "cumulative_share_pct": 20.48
+      },
+      "Azure": {
+        "rank": 2,
+        "cloud_provider": "Azure",
+        "service_name": "Virtual Machines",
+        "record_count": 6,
+        "total_cost": 295.6,
+        "mean_cost": 49.27,
+        "total_usage": 2900.0,
+        "cost_share_pct": 17.52,
+        "cumulative_share_pct": 38.0
+      }
+    }
+  },
+  "service_expenditure": [
+    {
+      "rank": 1,
+      "cloud_provider": "AWS",
+      "service_name": "Amazon EC2",
+      "record_count": 6,
+      "total_cost": 345.58,
+      "mean_cost": 57.6,
+      "total_usage": 3188.0,
+      "cost_share_pct": 20.48,
+      "cumulative_share_pct": 20.48
+    },
+    {
+      "rank": 2,
+      "cloud_provider": "Azure",
+      "service_name": "Virtual Machines",
+      "record_count": 6,
+      "total_cost": 295.6,
+      "mean_cost": 49.27,
+      "total_usage": 2900.0,
+      "cost_share_pct": 17.52,
+      "cumulative_share_pct": 38.0
+    },
+    {
+      "rank": 3,
+      "cloud_provider": "AWS",
+      "service_name": "Amazon CloudFront",
+      "record_count": 3,
+      "total_cost": 236.3,
+      "mean_cost": 78.77,
+      "total_usage": 2780.0,
+      "cost_share_pct": 14.0,
+      "cumulative_share_pct": 52.0
+    },
+    {
+      "rank": 4,
+      "cloud_provider": "AWS",
+      "service_name": "Amazon RDS",
+      "record_count": 3,
+      "total_cost": 210.0,
+      "mean_cost": 70.0,
+      "total_usage": 1500.0,
+      "cost_share_pct": 12.44,
+      "cumulative_share_pct": 64.45
+    },
+    {
+      "rank": 5,
+      "cloud_provider": "Azure",
+      "service_name": "Azure SQL Database",
+      "record_count": 3,
+      "total_cost": 201.6,
+      "mean_cost": 67.2,
+      "total_usage": 1440.0,
+      "cost_share_pct": 11.95,
+      "cumulative_share_pct": 76.39
+    },
+    {
+      "rank": 6,
+      "cloud_provider": "Azure",
+      "service_name": "Azure App Service",
+      "record_count": 3,
+      "total_cost": 163.8,
+      "mean_cost": 54.6,
+      "total_usage": 2184.0,
+      "cost_share_pct": 9.71,
+      "cumulative_share_pct": 86.1
+    },
+    {
+      "rank": 7,
+      "cloud_provider": "AWS",
+      "service_name": "Amazon S3",
+      "record_count": 3,
+      "total_cost": 115.0,
+      "mean_cost": 38.33,
+      "total_usage": 5000.0,
+      "cost_share_pct": 6.82,
+      "cumulative_share_pct": 92.92
+    },
+    {
+      "rank": 8,
+      "cloud_provider": "Azure",
+      "service_name": "Azure Blob Storage",
+      "record_count": 3,
+      "total_cost": 93.0,
+      "mean_cost": 31.0,
+      "total_usage": 4650.0,
+      "cost_share_pct": 5.51,
+      "cumulative_share_pct": 98.43
+    },
+    {
+      "rank": 9,
+      "cloud_provider": "AWS",
+      "service_name": "AWS Lambda",
+      "record_count": 3,
+      "total_cost": 15.15,
+      "mean_cost": 5.05,
+      "total_usage": 9050000.0,
+      "cost_share_pct": 0.9,
+      "cumulative_share_pct": 99.32
+    },
+    {
+      "rank": 10,
+      "cloud_provider": "Azure",
+      "service_name": "Azure Functions",
+      "record_count": 3,
+      "total_cost": 11.4,
+      "mean_cost": 3.8,
+      "total_usage": 6600000.0,
+      "cost_share_pct": 0.68,
+      "cumulative_share_pct": 100.0
+    }
+  ],
+  "region_expenditure": [
+    {
+      "cloud_provider": "AWS",
+      "region": "us-east-1",
+      "record_count": 9,
+      "total_cost": 397.33,
+      "mean_cost": 44.15,
+      "cost_share_pct": 23.55
+    },
+    {
+      "cloud_provider": "Azure",
+      "region": "eastus",
+      "record_count": 9,
+      "total_cost": 337.6,
+      "mean_cost": 37.51,
+      "cost_share_pct": 20.01
+    },
+    {
+      "cloud_provider": "AWS",
+      "region": "global",
+      "record_count": 3,
+      "total_cost": 236.3,
+      "mean_cost": 78.77,
+      "cost_share_pct": 14.0
+    },
+    {
+      "cloud_provider": "Azure",
+      "region": "westeurope",
+      "record_count": 6,
+      "total_cost": 226.2,
+      "mean_cost": 37.7,
+      "cost_share_pct": 13.41
+    },
+    {
+      "cloud_provider": "AWS",
+      "region": "ap-south-1",
+      "record_count": 3,
+      "total_cost": 210.0,
+      "mean_cost": 70.0,
+      "cost_share_pct": 12.44
+    },
+    {
+      "cloud_provider": "Azure",
+      "region": "centralindia",
+      "record_count": 3,
+      "total_cost": 201.6,
+      "mean_cost": 67.2,
+      "cost_share_pct": 11.95
+    },
+    {
+      "cloud_provider": "AWS",
+      "region": "eu-west-1",
+      "record_count": 3,
+      "total_cost": 78.4,
+      "mean_cost": 26.13,
+      "cost_share_pct": 4.65
+    }
+  ],
+  "period_expenditure": [
+    {
+      "billing_month": "2026-10",
+      "aws_cost": 293.35,
+      "azure_cost": 245.3,
+      "total_cost": 538.65,
+      "mom_change": NaN,
+      "mom_change_pct": NaN
+    },
+    {
+      "billing_month": "2026-11",
+      "aws_cost": 305.27,
+      "azure_cost": 253.35,
+      "total_cost": 558.62,
+      "mom_change": 19.97,
+      "mom_change_pct": 3.71
+    },
+    {
+      "billing_month": "2026-12",
+      "aws_cost": 323.41,
+      "azure_cost": 266.75,
+      "total_cost": 590.16,
+      "mom_change": 31.54,
+      "mom_change_pct": 5.65
+    }
+  ],
+  "unusual_cost_changes": {
+    "sufficient_history": true,
+    "months_available": [
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "threshold_pct": 25.0,
+    "flagged_changes": [],
+    "largest_changes": [
+      {
+        "cloud_provider": "Azure",
+        "service_name": "Azure Functions",
+        "billing_month": "2026-11",
+        "cost": 3.85,
+        "previous_cost": 3.1,
+        "cost_change": 0.75,
+        "pct_change": 24.19
+      },
+      {
+        "cloud_provider": "AWS",
+        "service_name": "AWS Lambda",
+        "billing_month": "2026-11",
+        "cost": 5.15,
+        "previous_cost": 4.2,
+        "cost_change": 0.95,
+        "pct_change": 22.62
+      },
+      {
+        "cloud_provider": "Azure",
+        "service_name": "Azure Functions",
+        "billing_month": "2026-12",
+        "cost": 4.45,
+        "previous_cost": 3.85,
+        "cost_change": 0.6,
+        "pct_change": 15.58
+      },
+      {
+        "cloud_provider": "AWS",
+        "service_name": "AWS Lambda",
+        "billing_month": "2026-12",
+        "cost": 5.8,
+        "previous_cost": 5.15,
+        "cost_change": 0.65,
+        "pct_change": 12.62
+      },
+      {
+        "cloud_provider": "AWS",
+        "service_name": "Amazon S3",
+        "billing_month": "2026-11",
+        "cost": 38.64,
+        "previous_cost": 34.5,
+        "cost_change": 4.14,
+        "pct_change": 12.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+rank,cloud_provider,service_name,record_count,total_cost,mean_cost,total_usage,cost_share_pct,cumulative_share_pct
+1,AWS,Amazon EC2,6,345.58,57.6,3188.0,20.48,20.48
+2,Azure,Virtual Machines,6,295.6,49.27,2900.0,17.52,38.0
+3,AWS,Amazon CloudFront,3,236.3,78.77,2780.0,14.0,52.0
+4,AWS,Amazon RDS,3,210.0,70.0,1500.0,12.44,64.45
+5,Azure,Azure SQL Database,3,201.6,67.2,1440.0,11.95,76.39
+6,Azure,Azure App Service,3,163.8,54.6,2184.0,9.71,86.1
+7,AWS,Amazon S3,3,115.0,38.33,5000.0,6.82,92.92
+8,Azure,Azure Blob Storage,3,93.0,31.0,4650.0,5.51,98.43
+9,AWS,AWS Lambda,3,15.15,5.05,9050000.0,0.9,99.32
+10,Azure,Azure Functions,3,11.4,3.8,6600000.0,0.68,100.0
