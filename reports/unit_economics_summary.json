@@ -1,0 +1,86 @@
+{
+  "data_notice": "Synthetic sample billing and user activity data for development/testing only.",
+  "summary": {
+    "currency": "USD",
+    "periods_analyzed": 3,
+    "period_alignment": {
+      "matched_periods": [
+        "2026-10",
+        "2026-11",
+        "2026-12"
+      ],
+      "unmatched_billing_periods": [],
+      "unmatched_user_periods": []
+    },
+    "total_cloud_cost": 1687.43,
+    "total_premium_user_months": 640,
+    "total_active_user_months": 4070,
+    "overall_cost_per_premium_user_month": 2.64,
+    "overall_cost_per_active_user_month": 0.41,
+    "avg_monthly_cost_per_premium_user": 2.67,
+    "avg_monthly_cost_per_active_user": 0.42,
+    "periods_with_zero_or_missing_premium": 0
+  },
+  "monthly_unit_economics": [
+    {
+      "billing_month": "2026-10",
+      "aws_cost": 293.35,
+      "azure_cost": 245.3,
+      "total_cost": 538.65,
+      "mom_change": NaN,
+      "mom_change_pct": NaN,
+      "billing_period": "2026-10",
+      "total_active_users": 1200.0,
+      "free_users": 1020,
+      "premium_users": 180.0,
+      "user_category": "all_tiers",
+      "data_source": "synthetic_sample",
+      "cost_per_premium_user": 2.99,
+      "cost_per_active_user": 0.45,
+      "premium_user_share_pct": 15.0,
+      "unit_economics_status": "valid",
+      "mom_cost_per_premium_change": NaN,
+      "mom_cost_per_premium_pct": NaN
+    },
+    {
+      "billing_month": "2026-11",
+      "aws_cost": 305.27,
+      "azure_cost": 253.35,
+      "total_cost": 558.62,
+      "mom_change": 19.97,
+      "mom_change_pct": 3.71,
+      "billing_period": "2026-11",
+      "total_active_users": 1350.0,
+      "free_users": 1140,
+      "premium_users": 210.0,
+      "user_category": "all_tiers",
+      "data_source": "synthetic_sample",
+      "cost_per_premium_user": 2.66,
+      "cost_per_active_user": 0.41,
+      "premium_user_share_pct": 15.56,
+      "unit_economics_status": "valid",
+      "mom_cost_per_premium_change": -0.33,
+      "mom_cost_per_premium_pct": -11.04
+    },
+    {
+      "billing_month": "2026-12",
+      "aws_cost": 323.41,
+      "azure_cost": 266.75,
+      "total_cost": 590.16,
+      "mom_change": 31.54,
+      "mom_change_pct": 5.65,
+      "billing_period": "2026-12",
+      "total_active_users": 1520.0,
+      "free_users": 1270,
+      "premium_users": 250.0,
+      "user_category": "all_tiers",
+      "data_source": "synthetic_sample",
+      "cost_per_premium_user": 2.36,
+      "cost_per_active_user": 0.39,
+      "premium_user_share_pct": 16.45,
+      "unit_economics_status": "valid",
+      "mom_cost_per_premium_change": -0.3,
+      "mom_cost_per_premium_pct": -11.28
+    }
+  ]
+}

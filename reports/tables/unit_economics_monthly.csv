@@ -1,0 +1,4 @@
+billing_month,aws_cost,azure_cost,total_cost,mom_change,mom_change_pct,billing_period,total_active_users,free_users,premium_users,user_category,data_source,cost_per_premium_user,cost_per_active_user,premium_user_share_pct,unit_economics_status,mom_cost_per_premium_change,mom_cost_per_premium_pct
+2026-10,293.35,245.3,538.65,,,2026-10,1200.0,1020,180.0,all_tiers,synthetic_sample,2.99,0.45,15.0,valid,,
+2026-11,305.27,253.35,558.62,19.97,3.71,2026-11,1350.0,1140,210.0,all_tiers,synthetic_sample,2.66,0.41,15.56,valid,-0.33,-11.04
+2026-12,323.41,266.75,590.16,31.54,5.65,2026-12,1520.0,1270,250.0,all_tiers,synthetic_sample,2.36,0.39,16.45,valid,-0.3,-11.28

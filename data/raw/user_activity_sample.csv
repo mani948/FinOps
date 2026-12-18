@@ -1,0 +1,4 @@
+billing_period,total_active_users,free_users,premium_users,user_category,data_source
+2026-10,1200,1020,180,all_tiers,synthetic_sample
+2026-11,1350,1140,210,all_tiers,synthetic_sample
+2026-12,1520,1270,250,all_tiers,synthetic_sample
