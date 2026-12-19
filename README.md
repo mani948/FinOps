@@ -94,8 +94,19 @@ FinOpsFlow/
 │
 ├── notebooks/               # Exploratory Data Analysis (EDA) notebooks
 ├── src/                     # Core Python modules (ingestion, cleaning, analysis)
-│   └── __init__.py
-├── dashboard/               # Interactive Streamlit dashboard (upcoming)
+│   ├── __init__.py
+│   ├── data_collection.py
+│   ├── data_integration.py
+│   ├── data_cleaning.py
+│   ├── data_validation.py
+│   ├── eda_analysis.py
+│   ├── cost_analysis.py
+│   └── unit_economics.py
+├── dashboard/               # Interactive Streamlit dashboard
+│   ├── __init__.py
+│   ├── app.py
+│   ├── charts.py
+│   └── data_loader.py
 ├── reports/                 # Generated analytical reports and exports
 ├── docs/                    # Project documentation and notes
 ├── tests/                   # Unit and integration tests
@@ -137,6 +148,12 @@ venv\Scripts\activate
 
 ```bash
 pip install -r requirements.txt
+```
+
+### 6. Launch the Interactive Dashboard
+
+```bash
+streamlit run dashboard/app.py
 ```
 
 ## Expected Outcomes
