@@ -270,7 +270,8 @@ def main() -> None:
     st.subheader("Calculated Business Insights")
     if metrics["insights"]:
         for item in metrics["insights"]:
-            st.markdown(f"- {item}")
+            # Escape literal '$' so Streamlit does not treat paired dollar signs as LaTeX math.
+            st.markdown(f"- {item.replace('$', r'\$')}")
     else:
         st.info("No calculated insights available for the current selection.")
 

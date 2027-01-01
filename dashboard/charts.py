@@ -30,11 +30,12 @@ def build_provider_comparison_chart(
         },
     )
     fig.update_traces(texttemplate="$%{text:,.2f}", textposition="outside")
+    max_val = float(provider_df["total_cost"].max()) if not provider_df.empty else 100.0
     fig.update_layout(
         height=380,
         margin=dict(t=55, b=40, l=45, r=20),
         legend_title_text="Provider",
-        yaxis=dict(rangemode="tozero"),
+        yaxis=dict(rangemode="tozero", range=[0, max_val * 1.18]),
     )
     return fig
 
@@ -111,11 +112,13 @@ def build_monthly_trend_chart(
     fig.update_traces(
         hovertemplate="%{fullData.name}<br>Period: %{x}<br>Cost: $%{y:,.2f}<extra></extra>"
     )
+    max_val = float(melted["monthly_spend"].max()) if not melted.empty else 100.0
     fig.update_layout(
         height=380,
         margin=dict(t=55, b=40, l=45, r=20),
         legend_title_text="Series",
-        yaxis=dict(rangemode="tozero"),
+        xaxis=dict(type="category"),
+        yaxis=dict(rangemode="tozero", range=[0, max_val * 1.18]),
     )
     return fig
 
@@ -142,10 +145,14 @@ def build_cost_per_premium_chart(
         },
     )
     fig.update_traces(line=dict(color="#E45756", width=3), marker=dict(size=8))
+    max_cpp = (
+        float(plot_df["cost_per_premium_user"].max()) if not plot_df.empty else 5.0
+    )
     fig.update_layout(
         height=380,
         margin=dict(t=55, b=40, l=45, r=20),
-        yaxis=dict(rangemode="tozero"),
+        xaxis=dict(type="category"),
+        yaxis=dict(rangemode="tozero", range=[0, max_cpp * 1.2]),
     )
     return fig
 
@@ -177,10 +184,20 @@ def build_service_expenditure_chart(
         },
     )
     fig.update_traces(texttemplate="$%{text:,.2f}", textposition="outside")
+    max_svc = float(plot_df["total_cost"].max()) if not plot_df.empty else 100.0
     fig.update_layout(
-        height=420,
-        margin=dict(t=55, b=40, l=20, r=40),
-        legend_title_text="Provider",
+        height=440,
+        margin=dict(t=55, b=75, l=20, r=30),
+        xaxis=dict(range=[0, max_svc * 1.32]),
+        yaxis=dict(categoryorder="total ascending"),
+        legend=dict(
+            title_text="Provider",
+            orientation="h",
+            yanchor="top",
+            y=-0.18,
+            xanchor="center",
+            x=0.5,
+        ),
     )
     return fig
 
@@ -213,9 +230,19 @@ def build_top_services_chart(
         },
     )
     fig.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
+    max_top = float(plot_df["total_cost"].max()) if not plot_df.empty else 100.0
     fig.update_layout(
-        height=420,
-        margin=dict(t=55, b=40, l=20, r=40),
-        legend_title_text="Provider",
+        height=440,
+        margin=dict(t=55, b=75, l=20, r=30),
+        xaxis=dict(range=[0, max_top * 1.3]),
+        yaxis=dict(categoryorder="total ascending"),
+        legend=dict(
+            title_text="Provider",
+            orientation="h",
+            yanchor="top",
+            y=-0.18,
+            xanchor="center",
+            x=0.5,
+        ),
     )
     return fig

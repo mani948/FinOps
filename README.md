@@ -5,7 +5,7 @@
 ![Project](https://img.shields.io/badge/Project-FinOpsFlow-blue)
 ![Domain](https://img.shields.io/badge/Domain-Data%20Analytics-green)
 ![Python](https://img.shields.io/badge/Language-Python-yellow)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](https://img.shields.io/badge/Status-v1.0%20Complete%20(Sample%20Data)-brightgreen)
 
 ## Project Overview
 
@@ -41,18 +41,19 @@ It also focuses on calculating unit economics metrics, particularly Cost per Pre
 
 ## Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming |
-| Pandas | Data cleaning and analysis |
-| NumPy | Numerical computations |
-| Apache Arrow | Efficient data processing |
-| PySpark | Large-scale data processing |
-| SQL | Data querying |
-| Matplotlib | Data visualization |
-| Plotly | Interactive visualizations |
-| Streamlit | Dashboard development |
-| Git & GitHub | Version control |
+| Technology | Purpose | Status |
+|---|---|---|
+| Python | Core programming | Implemented |
+| Pandas | Data cleaning and analysis | Implemented |
+| NumPy | Numerical computations | Implemented |
+| Apache Arrow | Typed columnar interchange & Parquet | Implemented |
+| Matplotlib | Static PNG visualizations | Implemented |
+| Plotly | Interactive HTML & dashboard charts | Implemented |
+| Streamlit | Interactive web dashboard | Implemented |
+| PyYAML & Pytest | Configuration & automated testing | Implemented |
+| Git & GitHub | Version control | Implemented |
+| PySpark | Large-scale data processing | Planned (Future) |
+| SQL | Analytical warehouse querying | Planned (Future) |
 
 ## Project Architecture
 
@@ -107,13 +108,20 @@ FinOpsFlow/
 │   ├── app.py
 │   ├── charts.py
 │   └── data_loader.py
-├── reports/                 # Generated analytical reports and exports
-├── docs/                    # Project documentation and notes
-├── tests/                   # Unit and integration tests
+├── reports/                 # Reports, figures, interactive HTML, and presentation
+│   ├── figures/
+│   ├── interactive/
+│   ├── tables/
+│   ├── FinOpsFlow_Final_Report.md
+│   └── FinOpsFlow_Final_Presentation.pptx
+├── docs/                    # Project & module documentation
+│   └── project_documentation.md
+├── tests/                   # Unit, integration, and dashboard tests
 │   └── __init__.py
 │
 ├── .gitignore               # Git exclusion rules
 ├── config.yaml              # Non-sensitive project configuration
+├── main.py                  # End-to-end analytical pipeline runner
 ├── requirements.txt         # Python dependencies
 └── README.md                # Project overview and setup guide
 ```
@@ -150,7 +158,19 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 6. Launch the Interactive Dashboard
+### 6. Run the End-to-End Pipeline
+
+```bash
+python main.py
+```
+
+### 7. Run Automated Tests
+
+```bash
+pytest -v
+```
+
+### 8. Launch the Interactive Dashboard
 
 ```bash
 streamlit run dashboard/app.py
@@ -193,9 +213,9 @@ GitHub Repository: https://github.com/mani948/FinOps
 
 ## Project Status
 
-Currently Under Development.
+**v1.0 Complete (Synthetic Sample Data).**
 
-This project is being developed as part of the Data Analytics Internship at Infotact Solutions.
+End-to-end data collection, integration, cleaning, validation, EDA, cloud cost analysis, unit economics (`Cost per Premium User`), interactive Streamlit dashboard, documentation, final report, and presentation deck have been completed as part of the Data Analytics Internship at Infotact Solutions. Note that current datasets are synthetic sample files (`data/raw/`), and `SQL`/`PySpark` remain planned future enhancements.
 
 ---
 
