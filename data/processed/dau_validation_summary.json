@@ -1,0 +1,32 @@
+{
+  "original_row_count": 61,
+  "missing_values_total": 0,
+  "missing_values_by_column": {
+    "date": 0,
+    "business_unit": 0,
+    "environment": 0,
+    "user_category": 0,
+    "daily_active_users": 0,
+    "data_source": 0
+  },
+  "invalid_date_records": 0,
+  "invalid_user_count_records": 0,
+  "invalid_business_unit_records": 0,
+  "duplicate_records": 0,
+  "valid_row_count": 61,
+  "distinct_dates": 32,
+  "business_units": [
+    "core_platform",
+    "platform_rnd",
+    "release_qa"
+  ],
+  "user_categories": [
+    "Free",
+    "Internal",
+    "Premium"
+  ],
+  "total_dau_sum": 33946,
+  "billing_join_total_rows": 36,
+  "billing_join_matched_rows": 36,
+  "billing_join_coverage_pct": 100.0
+}
